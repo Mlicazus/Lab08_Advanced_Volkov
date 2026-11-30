@@ -52,23 +52,49 @@
 // }
 // System.Console.WriteLine(SumDigits(4725));
 
-// Итоговая задача. Рекурсивный анализ числа
+// // Итоговая задача. Рекурсивный анализ числа
 
-void CountDigits(int n)
-{
-    if (n % 10 == 0)
-    {
-        return 0;
-    }
-    int count = 1 + CountDigits(n / 10);
-    System.Console.WriteLine(count);
-}
-CountDigits
-// int PrintDigits(int n)
+// int CountDigits(int n)
 // {
 //     if (n % 10 == 0)
 //     {
 //         return 0;
 //     }
-//     cw
+//     int count = 1 + CountDigits(n / 10);
+//     return count;
 // }
+// int SumDigits(int n)
+// {
+//     if (n % 10 == 0)
+//     {
+//         return 0;
+//     }
+//     int result = (n % 10) + SumDigits(n / 10);
+//     return result;
+// }
+// // int MaxDigit(int n, out int max)
+// // {
+// //     if (n == 0)
+// //     {
+// //         return 0;
+// //     }
+// //     int result = MaxDigit(n / 10);
+// //     if ((result % 10) > max)
+// //     {
+// //         max = result % 10;
+// //     }
+// //     return max;
+// // }
+// // int PrintDigits(int n)
+// // {
+// //     if (n % 10 == 0)
+// //     {
+// //         return 0;
+// //     }
+// // }
+// System.Console.Write($"Введите ваше число: ");
+// int num = int.Parse(System.Console.ReadLine());
+// System.Console.WriteLine($"Кол-во цифр: {CountDigits(num)}");
+// System.Console.WriteLine($"Сумма цифр: {SumDigits(num)}");
+// System.Console.WriteLine($"Максимальная цифра: ERROR (Reason for error: the program's author is stupid)");
+// System.Console.WriteLine($"Цифры: ERROR (Reason for error: the program's author is stupid)");
